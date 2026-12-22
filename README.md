@@ -1,2 +1,2 @@
-# Inkshift
+# Index
 Translation app
